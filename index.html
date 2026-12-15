@@ -4,6 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Português para concursos: teoria e questões comentadas</title>
+    <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18056803055"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-18056803055');
+  </script>
   <meta name="description" content="Conheça um curso online de português para concursos com teoria em blocos curtos, questões comentadas das principais bancas, acesso vitalício e garantia de 15 dias.">
   <style>
     :root{--bg:#f7f8fb;--card:#fff;--text:#172033;--muted:#5b657a;--brand:#14532d;--brand2:#16a34a;--accent:#facc15;--border:#e2e8f0}
@@ -115,5 +123,27 @@
       <p><strong>Contato:</strong> <a href="mailto:matheusffcosta@gmail.com">matheusffcosta@gmail.com</a></p>
     </div>
   </div></footer>
+  <script>
+    // Preserva UTMs/gclid da campanha ao clicar para a Hotmart e registra o clique de saída para medição futura.
+    (function(){
+      var params=new URLSearchParams(window.location.search);
+      var keep=['utm_source','utm_medium','utm_campaign','utm_content','utm_term','gclid','gbraid','wbraid'];
+      document.querySelectorAll('a[href*="go.hotmart.com"]').forEach(function(a){
+        try{
+          var url=new URL(a.href);
+          keep.forEach(function(k){ if(params.get(k) && !url.searchParams.get(k)) url.searchParams.set(k, params.get(k)); });
+          a.href=url.toString();
+        }catch(e){}
+        a.addEventListener('click', function(){
+          window.dataLayer=window.dataLayer||[];
+          window.dataLayer.push({event:'affiliate_click', affiliate_network:'hotmart', product:'academia_de_portugues'});
+          if(typeof window.gtag==='function'){
+            window.gtag('event','affiliate_click',{affiliate_network:'hotmart',product:'academia_de_portugues'});
+            window.gtag('event','conversion',{'send_to':'AW-18056803055/584cCMDf-swdEO_lk6JD'});
+          }
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
